@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "AsGaLore：一种加速梯度低秩投影的大模型微调方法"
+version: 1.0.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Ying"
+    given-names: "Yufeng"
+year: 2025
+repository-code: "https://github.com/YYF233333/AsGaLore"
